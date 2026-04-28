@@ -12,6 +12,10 @@ export default defineConfig({
           items: [
             { label: "Overview", slug: "architecture" },
             { label: "System Overview", slug: "architecture/system-overview" },
+            {
+              label: "Authentication Architecture",
+              slug: "architecture/authentication",
+            },
           ],
         },
         {
@@ -65,7 +69,14 @@ export default defineConfig({
         },
         {
           label: "Guides",
-          items: [{ label: "Guides", slug: "guides" }],
+          items: [
+            { label: "Guides", slug: "guides" },
+            { label: "Sign In a User", slug: "guides/sign-in" },
+            {
+              label: "Handle Token Refresh",
+              slug: "guides/handle-token-refresh",
+            },
+          ],
         },
       ],
       defaultLocale: "root",
