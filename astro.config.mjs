@@ -6,6 +6,11 @@ export default defineConfig({
     starlight({
       title: "Eduxal Developer Docs",
       description: "Developer documentation for the Eduxal platform",
+      logo: {
+        src: "./src/assets/logo.png",
+        alt: "Eduxal",
+      },
+      favicon: "/favicon.png",
       sidebar: [
         {
           label: "Architecture",
