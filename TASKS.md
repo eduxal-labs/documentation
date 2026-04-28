@@ -112,10 +112,10 @@ This task list is intentionally detailed so the work can be executed in phases.
 - [x] Add pages for high-level system understanding
 
 ### Architecture section should eventually include
-- [ ] system overview
-- [ ] service boundaries
-- [ ] trust boundaries
-- [ ] authentication architecture
+- [x] system overview
+- [x] service boundaries
+- [x] trust boundaries
+- [x] authentication architecture
 - [ ] device / MQTT architecture
 - [ ] integration architecture
 - [ ] sequence diagrams
@@ -203,8 +203,8 @@ Create the Authentication docs under something like:
 ### 5.4 Authentication landing page
 - [x] Add a service summary
 - [x] Explain what the Authentication service is responsible for
-- [ ] Link to all auth subpages
-- [ ] Include quick links for common tasks
+- [x] Link to all auth subpages
+- [x] Include quick links for common tasks
 
 ### 5.5 Authentication overview page
 - [x] Explain the purpose of the service
@@ -239,12 +239,12 @@ For each flow:
 - [x] Document how clients should store/replace tokens at a high level
 
 ### 5.8 API reference page
-- [ ] Add grouped endpoint reference for auth endpoints
-- [ ] Keep request/response examples
-- [ ] Keep auth requirements
-- [ ] Keep status codes
-- [ ] Keep client-relevant timing details
-- [ ] Remove internal implementation details
+- [x] Add grouped endpoint reference for auth endpoints
+- [x] Keep request/response examples
+- [x] Keep auth requirements
+- [x] Keep status codes
+- [x] Keep client-relevant timing details
+- [x] Remove internal implementation details
 
 ### 5.9 User endpoints page
 Document:
@@ -288,33 +288,33 @@ Document:
 ## 6. Authentication Content Quality Checklist
 
 ### 6.1 Keep these details
-- [ ] token types
-- [ ] token TTLs
-- [ ] verification code TTL
-- [ ] resend cooldown windows
-- [ ] auth requirements per endpoint
-- [ ] request/response shapes
-- [ ] client handling guidance
-- [ ] status codes
-- [ ] public error messages
+- [x] token types
+- [x] token TTLs
+- [x] verification code TTL
+- [x] resend cooldown windows
+- [x] auth requirements per endpoint
+- [x] request/response shapes
+- [x] client handling guidance
+- [x] status codes
+- [x] public error messages
 
 ### 6.2 Avoid these details
-- [ ] database/storage technology names
-- [ ] framework/runtime names
-- [ ] internal serializer annotations
-- [ ] internal enum names unless intentionally public
-- [ ] internal token format details unless intentionally public
-- [ ] internal operation ordering unless it affects client behavior
-- [ ] internal cleanup mechanisms unless client-visible
-- [ ] implementation-specific failure causes that do not help integrators
+- [x] database/storage technology names
+- [x] framework/runtime names
+- [x] internal serializer annotations
+- [x] internal enum names unless intentionally public
+- [x] internal token format details unless intentionally public
+- [x] internal operation ordering unless it affects client behavior
+- [x] internal cleanup mechanisms unless client-visible
+- [x] implementation-specific failure causes that do not help integrators
 
 ### 6.3 Consistency checks
-- [ ] use consistent token naming
-- [ ] use consistent auth badge wording
-- [ ] use consistent error wording
-- [ ] use consistent placeholder values
-- [ ] use consistent endpoint formatting
-- [ ] use consistent terminology for identifiers and timestamps
+- [x] use consistent token naming
+- [x] use consistent auth badge wording
+- [x] use consistent error wording
+- [x] use consistent placeholder values
+- [x] use consistent endpoint formatting
+- [x] use consistent terminology for identifiers and timestamps
 
 ---
 
@@ -374,37 +374,37 @@ For each architecture page:
 Create shared reference pages for cross-cutting conventions.
 
 ### Suggested pages
-- [ ] `docs/reference/glossary.md`
-- [ ] `docs/reference/error-handling.md`
-- [ ] `docs/reference/status-codes.md`
-- [ ] `docs/reference/timestamps-and-timezones.md`
-- [ ] `docs/reference/naming-conventions.md`
-- [ ] `docs/reference/auth-conventions.md`
-- [ ] `docs/reference/mqtt-topic-conventions.md` (future)
+- [x] `src/content/docs/reference/glossary.md`
+- [ ] `src/content/docs/reference/error-handling.md`
+- [x] `src/content/docs/reference/status-codes.md`
+- [ ] `src/content/docs/reference/timestamps-and-timezones.md`
+- [ ] `src/content/docs/reference/naming-conventions.md`
+- [x] `src/content/docs/reference/auth-conventions.md`
+- [ ] `src/content/docs/reference/mqtt-topic-conventions.md` (future)
 
 ### Reference content should include
-- [ ] common terminology
-- [ ] shared status code meanings
-- [ ] timestamp format conventions
-- [ ] identifier conventions
-- [ ] auth header conventions
-- [ ] retry guidance where shared across services
+- [x] common terminology
+- [x] shared status code meanings
+- [x] timestamp format conventions
+- [x] identifier conventions
+- [x] auth header conventions
+- [x] retry guidance where shared across services
 
 ---
 
 ## 10. Guides to Add Early
 
 ### Authentication-related guides
-- [ ] Sign in an existing user
+- [x] Sign in an existing user
 - [ ] Register a new user
-- [ ] Handle token refresh in a frontend app
+- [x] Handle token refresh in a frontend app
 - [ ] Change a phone number
 - [ ] Delete an account safely
 - [ ] Handle auth errors in the client
 
 ### Architecture-related guides
 - [ ] How to read the system architecture docs
-- [ ] How services interact at a high level
+- [x] How services interact at a high level
 
 ### Future IoT-related guides
 - [ ] Connect a device
@@ -427,7 +427,7 @@ Create shared reference pages for cross-cutting conventions.
 - [x] migrate auth overview
 - [x] migrate auth flows
 - [x] migrate token docs
-- [ ] migrate API reference (auth endpoints — pending)
+- [x] migrate API reference (auth endpoints — complete)
 - [x] migrate user endpoints
 - [x] migrate session endpoints
 - [x] migrate account deletion docs
@@ -437,7 +437,7 @@ Create shared reference pages for cross-cutting conventions.
 ### Phase 3: Architecture docs
 - [x] create architecture landing page
 - [x] add system overview page
-- [ ] add auth architecture page
+- [x] add auth architecture page
 - [ ] add first diagrams
 - [ ] add explanatory markdown around diagrams
 
