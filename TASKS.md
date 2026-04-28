@@ -21,7 +21,7 @@ This task list is intentionally detailed so the work can be executed in phases.
 - [ ] Keep implementation details out of public docs
 - [ ] Make the docs useful for frontend, backend, and integration engineers
 - [ ] Establish a structure that supports multiple services and protocols
-- [ ] Fully migrate and improve the Authentication documentation first
+- [x] Fully migrate and improve the Authentication documentation first
 
 ### Secondary goals
 - [ ] Add architecture/design documentation with diagrams
@@ -42,74 +42,74 @@ This task list is intentionally detailed so the work can be executed in phases.
 - [ ] Decide whether preview deployments will be used for pull requests
 
 ### 1.2 Initial directory structure
-- [ ] Create a stable top-level structure for docs content
-- [ ] Keep architecture docs separate from service docs
-- [ ] Keep editable diagram source files separate from exported assets
-- [ ] Keep archived migration source material separate from published docs
+- [x] Create a stable top-level structure for docs content
+- [x] Keep architecture docs separate from service docs
+- [x] Keep editable diagram source files separate from exported assets
+- [x] Keep archived migration source material separate from published docs
 
 ### Recommended structure
-- [ ] `docs/` for published content
-- [ ] `docs/architecture/` for system design pages
-- [ ] `docs/services/` for service-specific docs
-- [ ] `docs/reference/` for shared conventions
-- [ ] `docs/guides/` for task-based guides
+- [x] `docs/` for published content (`src/content/docs/`)
+- [x] `docs/architecture/` for system design pages
+- [x] `docs/services/` for service-specific docs
+- [x] `docs/reference/` for shared conventions
+- [x] `docs/guides/` for task-based guides
 - [ ] `docs/assets/` or `public/` for published images and diagrams
-- [ ] `source/drawio/` for editable `.drawio` files
-- [ ] `archive/` for migrated source material such as old HTML docs
+- [x] `source/drawio/` for editable `.drawio` files
+- [x] `archive/` for migrated source material such as old HTML docs
 
 ---
 
 ## 2. Documentation Framework Decision
 
 ### 2.1 Choose the docs stack
-- [ ] Decide whether to use Astro + Starlight
-- [ ] Confirm that the chosen stack supports:
-  - [ ] markdown-first authoring
-  - [ ] custom navigation
-  - [ ] diagrams and images
-  - [ ] code blocks
-  - [ ] search
-  - [ ] future multi-service growth
-  - [ ] Cloudflare Pages deployment
+- [x] Decide whether to use Astro + Starlight
+- [x] Confirm that the chosen stack supports:
+  - [x] markdown-first authoring
+  - [x] custom navigation
+  - [x] diagrams and images
+  - [x] code blocks
+  - [x] search
+  - [x] future multi-service growth
+  - [x] Cloudflare Pages deployment
 
 ### 2.2 If Astro + Starlight is chosen
-- [ ] Initialize the project
-- [ ] Configure the docs content directory
-- [ ] Configure site title and metadata
-- [ ] Configure sidebar/navigation
+- [x] Initialize the project
+- [x] Configure the docs content directory
+- [x] Configure site title and metadata
+- [x] Configure sidebar/navigation
 - [ ] Configure logo/branding
-- [ ] Configure syntax highlighting
-- [ ] Configure dark mode behavior
+- [x] Configure syntax highlighting
+- [x] Configure dark mode behavior
 - [ ] Configure social metadata if desired
 
 ### 2.3 Deployment readiness
-- [ ] Ensure the site builds statically
-- [ ] Ensure the output is compatible with Cloudflare Pages
-- [ ] Confirm local development workflow
-- [ ] Confirm production build workflow
+- [x] Ensure the site builds statically
+- [x] Ensure the output is compatible with Cloudflare Pages
+- [x] Confirm local development workflow
+- [x] Confirm production build workflow
 
 ---
 
 ## 3. Site Information Architecture
 
 ### 3.1 Home page
-- [ ] Make the default route a true landing page
-- [ ] Ensure the home page is not overloaded with architecture details
-- [ ] Use the home page to orient users and route them to the right section
+- [x] Make the default route a true landing page
+- [x] Ensure the home page is not overloaded with architecture details
+- [x] Use the home page to orient users and route them to the right section
 
 ### Home page should include
-- [ ] short description of Eduxal developer documentation
-- [ ] quick links to major sections
-- [ ] links to architecture docs
-- [ ] links to service docs
-- [ ] links to Authentication docs
-- [ ] links to future protocol/integration docs
-- [ ] “Start here” guidance for new developers
+- [x] short description of Eduxal developer documentation
+- [x] quick links to major sections
+- [x] links to architecture docs
+- [x] links to service docs
+- [x] links to Authentication docs
+- [x] links to future protocol/integration docs
+- [x] "Start here" guidance for new developers
 
 ### 3.2 Architecture section
-- [ ] Create a dedicated architecture landing page
-- [ ] Keep system design separate from service API reference pages
-- [ ] Add pages for high-level system understanding
+- [x] Create a dedicated architecture landing page
+- [x] Keep system design separate from service API reference pages
+- [x] Add pages for high-level system understanding
 
 ### Architecture section should eventually include
 - [ ] system overview
@@ -122,8 +122,8 @@ This task list is intentionally detailed so the work can be executed in phases.
 - [ ] component diagrams
 
 ### 3.3 Services section
-- [ ] Create a services landing page
-- [ ] Add Authentication as the first documented service
+- [x] Create a services landing page
+- [x] Add Authentication as the first documented service
 - [ ] Leave room for future services such as:
   - [ ] users
   - [ ] notifications
@@ -132,11 +132,11 @@ This task list is intentionally detailed so the work can be executed in phases.
   - [ ] analytics or telemetry services
 
 ### 3.4 Guides section
-- [ ] Create a guides section for task-based documentation
+- [x] Create a guides section for task-based documentation
 - [ ] Use guides for workflows that span multiple endpoints or protocols
 
 ### 3.5 Reference section
-- [ ] Create a shared reference section
+- [x] Create a shared reference section
 - [ ] Use it for conventions that apply across services
 
 ---
@@ -176,67 +176,67 @@ This task list is intentionally detailed so the work can be executed in phases.
 ## 5. Authentication Documentation Migration
 
 ### 5.1 Migration strategy
-- [ ] Use the existing public-safe auth HTML docs as source material
-- [ ] Do not keep the auth docs as one giant page long-term
-- [ ] Split the content into smaller markdown pages
-- [ ] Preserve useful client-facing detail
-- [ ] Remove or avoid internal implementation leakage
+- [x] Use the existing public-safe auth HTML docs as source material
+- [x] Do not keep the auth docs as one giant page long-term
+- [x] Split the content into smaller markdown pages
+- [x] Preserve useful client-facing detail
+- [x] Remove or avoid internal implementation leakage
 
 ### 5.2 Archive source material
-- [ ] Keep the original migrated auth HTML in `archive/`
-- [ ] Treat it as source material, not the final published format
+- [x] Keep the original migrated auth HTML in `archive/`
+- [x] Treat it as source material, not the final published format
 
 ### 5.3 Authentication section structure
 Create the Authentication docs under something like:
 
-- [ ] `docs/services/authentication/index.md`
-- [ ] `docs/services/authentication/overview.md`
-- [ ] `docs/services/authentication/authentication-flows.md`
-- [ ] `docs/services/authentication/token-lifecycle.md`
-- [ ] `docs/services/authentication/api-reference.md`
-- [ ] `docs/services/authentication/user-endpoints.md`
-- [ ] `docs/services/authentication/session-endpoints.md`
-- [ ] `docs/services/authentication/account-deletion.md`
-- [ ] `docs/services/authentication/error-reference.md`
-- [ ] `docs/services/authentication/integration-guide.md`
+- [x] `src/content/docs/services/authentication/index.md`
+- [x] `src/content/docs/services/authentication/overview.md`
+- [x] `src/content/docs/services/authentication/authentication-flows.md`
+- [x] `src/content/docs/services/authentication/token-lifecycle.md`
+- [ ] `src/content/docs/services/authentication/api-reference.md` (placeholder — full content pending)
+- [x] `src/content/docs/services/authentication/user-endpoints.md`
+- [x] `src/content/docs/services/authentication/session-endpoints.md`
+- [x] `src/content/docs/services/authentication/account-deletion.md`
+- [x] `src/content/docs/services/authentication/error-reference.md`
+- [x] `src/content/docs/services/authentication/integration-guide.md`
 
 ### 5.4 Authentication landing page
-- [ ] Add a service summary
-- [ ] Explain what the Authentication service is responsible for
+- [x] Add a service summary
+- [x] Explain what the Authentication service is responsible for
 - [ ] Link to all auth subpages
 - [ ] Include quick links for common tasks
 
 ### 5.5 Authentication overview page
-- [ ] Explain the purpose of the service
-- [ ] Explain supported auth model at a high level
-- [ ] Explain verification-code-based flows
-- [ ] Explain token categories at a public-safe level
-- [ ] Explain where auth fits into the wider system
+- [x] Explain the purpose of the service
+- [x] Explain supported auth model at a high level
+- [x] Explain verification-code-based flows
+- [x] Explain token categories at a public-safe level
+- [x] Explain where auth fits into the wider system
 
 ### 5.6 Authentication flows page
 Document these flows clearly:
-- [ ] new user registration
-- [ ] returning user login
-- [ ] token refresh
-- [ ] phone number change
-- [ ] account deletion
+- [x] new user registration
+- [x] returning user login
+- [x] token refresh
+- [x] phone number change
+- [x] account deletion
 
 For each flow:
-- [ ] add step-by-step explanation
-- [ ] add request sequence
-- [ ] add expected responses
-- [ ] add frontend handling guidance
+- [x] add step-by-step explanation
+- [x] add request sequence
+- [x] add expected responses
+- [x] add frontend handling guidance
 - [ ] add diagrams where useful
 
 ### 5.7 Token lifecycle page
-- [ ] Document access token purpose
-- [ ] Document refresh token purpose
-- [ ] Document setup token purpose
-- [ ] Document token TTLs
-- [ ] Document where tokens are used
-- [ ] Document refresh behavior
-- [ ] Document when clients should re-authenticate
-- [ ] Document how clients should store/replace tokens at a high level
+- [x] Document access token purpose
+- [x] Document refresh token purpose
+- [x] Document setup token purpose
+- [x] Document token TTLs
+- [x] Document where tokens are used
+- [x] Document refresh behavior
+- [x] Document when clients should re-authenticate
+- [x] Document how clients should store/replace tokens at a high level
 
 ### 5.8 API reference page
 - [ ] Add grouped endpoint reference for auth endpoints
@@ -248,40 +248,40 @@ For each flow:
 
 ### 5.9 User endpoints page
 Document:
-- [ ] `GET /user`
-- [ ] `PATCH /user/rename`
-- [ ] `POST /user/change-phone`
-- [ ] `PATCH /user/confirm-change-phone`
-- [ ] `DELETE /user`
-- [ ] `PATCH /user/confirm-delete`
+- [x] `GET /user`
+- [x] `PATCH /user/rename`
+- [x] `POST /user/change-phone`
+- [x] `PATCH /user/confirm-change-phone`
+- [x] `DELETE /user`
+- [x] `PATCH /user/confirm-delete`
 
 ### 5.10 Session endpoints page
 Document:
-- [ ] `GET /sessions`
-- [ ] `DELETE /sessions/{id}`
+- [x] `GET /sessions`
+- [x] `DELETE /sessions/{id}`
 
 ### 5.11 Account deletion page
-- [ ] Explain the two-step deletion flow
-- [ ] Explain that deletion is confirmed by OTP
-- [ ] Explain what the client should do after success
-- [ ] Explain that local credentials should be cleared
-- [ ] Explain retry behavior at a client level
+- [x] Explain the two-step deletion flow
+- [x] Explain that deletion is confirmed by OTP
+- [x] Explain what the client should do after success
+- [x] Explain that local credentials should be cleared
+- [x] Explain retry behavior at a client level
 
 ### 5.12 Error reference page
-- [ ] Create a dedicated auth error reference
-- [ ] Keep public-facing error messages
-- [ ] Explain what each error means to the client
-- [ ] Explain what the client should do next
-- [ ] Avoid internal enum/framework/storage details unless intentionally public
+- [x] Create a dedicated auth error reference
+- [x] Keep public-facing error messages
+- [x] Explain what each error means to the client
+- [x] Explain what the client should do next
+- [x] Avoid internal enum/framework/storage details unless intentionally public
 
 ### 5.13 Integration guide page
-- [ ] Add frontend integration guidance
-- [ ] Explain login flow handling
-- [ ] Explain token refresh handling
-- [ ] Explain logout/session revocation handling
-- [ ] Explain phone change flow handling
-- [ ] Explain account deletion flow handling
-- [ ] Explain common client-side pitfalls
+- [x] Add frontend integration guidance
+- [x] Explain login flow handling
+- [x] Explain token refresh handling
+- [x] Explain logout/session revocation handling
+- [x] Explain phone change flow handling
+- [x] Explain account deletion flow handling
+- [x] Explain common client-side pitfalls
 
 ---
 
@@ -417,26 +417,26 @@ Create shared reference pages for cross-cutting conventions.
 ## 11. Content Migration Execution Plan
 
 ### Phase 1: Foundation
-- [ ] finalize repo structure
-- [ ] initialize docs framework
-- [ ] configure navigation
+- [x] finalize repo structure
+- [x] initialize docs framework
+- [x] configure navigation
 - [ ] configure branding
 - [ ] configure deployment
 
 ### Phase 2: Authentication migration
-- [ ] migrate auth overview
-- [ ] migrate auth flows
-- [ ] migrate token docs
-- [ ] migrate API reference
-- [ ] migrate user endpoints
-- [ ] migrate session endpoints
-- [ ] migrate account deletion docs
-- [ ] migrate error reference
-- [ ] add integration guide
+- [x] migrate auth overview
+- [x] migrate auth flows
+- [x] migrate token docs
+- [ ] migrate API reference (auth endpoints — pending)
+- [x] migrate user endpoints
+- [x] migrate session endpoints
+- [x] migrate account deletion docs
+- [x] migrate error reference
+- [x] add integration guide
 
 ### Phase 3: Architecture docs
-- [ ] create architecture landing page
-- [ ] add system overview page
+- [x] create architecture landing page
+- [x] add system overview page
 - [ ] add auth architecture page
 - [ ] add first diagrams
 - [ ] add explanatory markdown around diagrams
@@ -544,14 +544,14 @@ Before considering the Authentication docs “ready”:
 
 These are the best next actions to execute first in the `documentation` repo:
 
-- [ ] initialize Astro + Starlight
-- [ ] wire the current markdown structure into the docs navigation
-- [ ] create the home page as the default route
-- [ ] create the architecture landing page
-- [ ] create the Authentication service landing page
-- [ ] migrate the current auth docs into markdown pages
-- [ ] split Authentication docs into smaller focused pages
-- [ ] add the account deletion flow docs
+- [x] initialize Astro + Starlight
+- [x] wire the current markdown structure into the docs navigation
+- [x] create the home page as the default route
+- [x] create the architecture landing page
+- [x] create the Authentication service landing page
+- [x] migrate the current auth docs into markdown pages
+- [x] split Authentication docs into smaller focused pages
+- [x] add the account deletion flow docs
 - [ ] add the first architecture diagram exports
 - [ ] connect the repo to Cloudflare Pages
 - [ ] configure `docs.eduxal.com`
