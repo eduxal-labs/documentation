@@ -348,9 +348,9 @@ For each architecture page:
 ## 8. Future MQTT / AWS IoT Documentation Preparation
 
 ### 8.1 Create room in the structure now
-- [ ] Reserve a future `docs/services/iot/` or similar section
-- [ ] Reserve a future `docs/reference/mqtt-topic-conventions.md`
-- [ ] Reserve a future `docs/guides/connect-device.md`
+- [x] Reserve a future `src/content/docs/services/iot/` or similar section
+- [ ] Reserve a future `src/content/docs/reference/mqtt-topic-conventions.md`
+- [ ] Reserve a future `src/content/docs/guides/connect-device.md`
 
 ### 8.2 Future IoT docs should likely include
 - [ ] service overview
@@ -375,10 +375,10 @@ Create shared reference pages for cross-cutting conventions.
 
 ### Suggested pages
 - [x] `src/content/docs/reference/glossary.md`
-- [ ] `src/content/docs/reference/error-handling.md`
+- [x] `src/content/docs/reference/error-handling.md`
 - [x] `src/content/docs/reference/status-codes.md`
-- [ ] `src/content/docs/reference/timestamps-and-timezones.md`
-- [ ] `src/content/docs/reference/naming-conventions.md`
+- [x] `src/content/docs/reference/timestamps-and-timezones.md`
+- [x] `src/content/docs/reference/naming-conventions.md`
 - [x] `src/content/docs/reference/auth-conventions.md`
 - [ ] `src/content/docs/reference/mqtt-topic-conventions.md` (future)
 
@@ -396,11 +396,11 @@ Create shared reference pages for cross-cutting conventions.
 
 ### Authentication-related guides
 - [x] Sign in an existing user
-- [ ] Register a new user
+- [x] Register a new user
 - [x] Handle token refresh in a frontend app
-- [ ] Change a phone number
-- [ ] Delete an account safely
-- [ ] Handle auth errors in the client
+- [x] Change a phone number
+- [x] Delete an account safely
+- [x] Handle auth errors in the client
 
 ### Architecture-related guides
 - [ ] How to read the system architecture docs
@@ -562,27 +562,27 @@ These are the best next actions to execute first in the `documentation` repo:
 
 This is the recommended initial navigation model:
 
-- [ ] Home
-- [ ] Architecture
-  - [ ] Overview
-  - [ ] System Overview
-  - [ ] Authentication Architecture
-- [ ] Services
-  - [ ] Authentication
-    - [ ] Overview
-    - [ ] Authentication Flows
-    - [ ] Token Lifecycle
-    - [ ] API Reference
-    - [ ] User Endpoints
-    - [ ] Session Endpoints
-    - [ ] Account Deletion
-    - [ ] Error Reference
-    - [ ] Integration Guide
-- [ ] Reference
-  - [ ] Glossary
-  - [ ] Status Codes
-  - [ ] Auth Conventions
-- [ ] Guides
+- [x] Home
+- [x] Architecture
+  - [x] Overview
+  - [x] System Overview
+  - [x] Authentication Architecture
+- [x] Services
+  - [x] Authentication
+    - [x] Overview
+    - [x] Authentication Flows
+    - [x] Token Lifecycle
+    - [x] API Reference
+    - [x] User Endpoints
+    - [x] Session Endpoints
+    - [x] Account Deletion
+    - [x] Error Reference
+    - [x] Integration Guide
+- [x] Reference
+  - [x] Glossary
+  - [x] Status Codes
+  - [x] Auth Conventions
+- [x] Guides
 
 ---
 
