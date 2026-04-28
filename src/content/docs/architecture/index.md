@@ -4,7 +4,7 @@ title: Architecture
 
 # Architecture
 
-This section contains system-level design documentation for the Eduxal platform.
+This section contains system-level and service-level design documentation for the Eduxal platform.
 
 It is intended for:
 
@@ -14,7 +14,8 @@ It is intended for:
 
 ## Pages
 
-- [System overview](./system-overview.md)
+- [System Overview](./system-overview.md)
+- [Authentication Architecture](./authentication.md)
 
 ## Diagrams
 

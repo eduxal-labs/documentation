@@ -57,6 +57,10 @@ export default defineConfig({
                 },
               ],
             },
+            {
+              label: "IoT & Device Services",
+              items: [{ label: "IoT Overview", slug: "services/iot" }],
+            },
           ],
         },
         {
@@ -65,6 +69,15 @@ export default defineConfig({
             { label: "Glossary", slug: "reference/glossary" },
             { label: "Status Codes", slug: "reference/status-codes" },
             { label: "Auth Conventions", slug: "reference/auth-conventions" },
+            { label: "Error Handling", slug: "reference/error-handling" },
+            {
+              label: "Timestamps & Timezones",
+              slug: "reference/timestamps-and-timezones",
+            },
+            {
+              label: "Naming Conventions",
+              slug: "reference/naming-conventions",
+            },
           ],
         },
         {
@@ -76,6 +89,13 @@ export default defineConfig({
               label: "Handle Token Refresh",
               slug: "guides/handle-token-refresh",
             },
+            { label: "Register a New User", slug: "guides/register-new-user" },
+            {
+              label: "Change a Phone Number",
+              slug: "guides/change-phone-number",
+            },
+            { label: "Delete an Account", slug: "guides/delete-account" },
+            { label: "Handle Auth Errors", slug: "guides/handle-auth-errors" },
           ],
         },
       ],
