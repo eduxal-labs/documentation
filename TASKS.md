@@ -1,0 +1,601 @@
+# Documentation Project Tasks
+
+This file is the working task list for building the public developer documentation site for Eduxal in the separate `documentation` repository.
+
+The goal is to produce a polished, scalable documentation portal for:
+
+- system architecture and design
+- Authentication service documentation
+- future HTTP API documentation
+- future AWS IoT / MQTT documentation
+- future service and integration guides
+
+This task list is intentionally detailed so the work can be executed in phases.
+
+---
+
+## 0. Project Goals
+
+### Primary goals
+- [ ] Create a public documentation site hosted at `docs.eduxal.com`
+- [ ] Keep implementation details out of public docs
+- [ ] Make the docs useful for frontend, backend, and integration engineers
+- [ ] Establish a structure that supports multiple services and protocols
+- [ ] Fully migrate and improve the Authentication documentation first
+
+### Secondary goals
+- [ ] Add architecture/design documentation with diagrams
+- [ ] Make the docs visually polished and easy to navigate
+- [ ] Create a maintainable content structure for future services
+- [ ] Prepare for future MQTT / AWS IoT documentation
+- [ ] Make the docs easy to review and update in Git
+
+---
+
+## 1. Repository Foundation
+
+### 1.1 Repository setup
+- [ ] Confirm the `documentation` repository is the canonical public docs repo
+- [ ] Add a clear `README.md` explaining the purpose of the repo
+- [ ] Define contribution expectations for docs updates
+- [ ] Decide branch strategy for docs changes
+- [ ] Decide whether preview deployments will be used for pull requests
+
+### 1.2 Initial directory structure
+- [ ] Create a stable top-level structure for docs content
+- [ ] Keep architecture docs separate from service docs
+- [ ] Keep editable diagram source files separate from exported assets
+- [ ] Keep archived migration source material separate from published docs
+
+### Recommended structure
+- [ ] `docs/` for published content
+- [ ] `docs/architecture/` for system design pages
+- [ ] `docs/services/` for service-specific docs
+- [ ] `docs/reference/` for shared conventions
+- [ ] `docs/guides/` for task-based guides
+- [ ] `docs/assets/` or `public/` for published images and diagrams
+- [ ] `source/drawio/` for editable `.drawio` files
+- [ ] `archive/` for migrated source material such as old HTML docs
+
+---
+
+## 2. Documentation Framework Decision
+
+### 2.1 Choose the docs stack
+- [ ] Decide whether to use Astro + Starlight
+- [ ] Confirm that the chosen stack supports:
+  - [ ] markdown-first authoring
+  - [ ] custom navigation
+  - [ ] diagrams and images
+  - [ ] code blocks
+  - [ ] search
+  - [ ] future multi-service growth
+  - [ ] Cloudflare Pages deployment
+
+### 2.2 If Astro + Starlight is chosen
+- [ ] Initialize the project
+- [ ] Configure the docs content directory
+- [ ] Configure site title and metadata
+- [ ] Configure sidebar/navigation
+- [ ] Configure logo/branding
+- [ ] Configure syntax highlighting
+- [ ] Configure dark mode behavior
+- [ ] Configure social metadata if desired
+
+### 2.3 Deployment readiness
+- [ ] Ensure the site builds statically
+- [ ] Ensure the output is compatible with Cloudflare Pages
+- [ ] Confirm local development workflow
+- [ ] Confirm production build workflow
+
+---
+
+## 3. Site Information Architecture
+
+### 3.1 Home page
+- [ ] Make the default route a true landing page
+- [ ] Ensure the home page is not overloaded with architecture details
+- [ ] Use the home page to orient users and route them to the right section
+
+### Home page should include
+- [ ] short description of Eduxal developer documentation
+- [ ] quick links to major sections
+- [ ] links to architecture docs
+- [ ] links to service docs
+- [ ] links to Authentication docs
+- [ ] links to future protocol/integration docs
+- [ ] “Start here” guidance for new developers
+
+### 3.2 Architecture section
+- [ ] Create a dedicated architecture landing page
+- [ ] Keep system design separate from service API reference pages
+- [ ] Add pages for high-level system understanding
+
+### Architecture section should eventually include
+- [ ] system overview
+- [ ] service boundaries
+- [ ] trust boundaries
+- [ ] authentication architecture
+- [ ] device / MQTT architecture
+- [ ] integration architecture
+- [ ] sequence diagrams
+- [ ] component diagrams
+
+### 3.3 Services section
+- [ ] Create a services landing page
+- [ ] Add Authentication as the first documented service
+- [ ] Leave room for future services such as:
+  - [ ] users
+  - [ ] notifications
+  - [ ] payments
+  - [ ] IoT/device services
+  - [ ] analytics or telemetry services
+
+### 3.4 Guides section
+- [ ] Create a guides section for task-based documentation
+- [ ] Use guides for workflows that span multiple endpoints or protocols
+
+### 3.5 Reference section
+- [ ] Create a shared reference section
+- [ ] Use it for conventions that apply across services
+
+---
+
+## 4. Branding and UX
+
+### 4.1 Visual identity
+- [ ] Add Eduxal branding to the docs site
+- [ ] Add logo assets if available
+- [ ] Choose a clean color palette
+- [ ] Ensure the docs feel like part of the Eduxal product ecosystem
+
+### 4.2 Navigation quality
+- [ ] Make top-level navigation intuitive
+- [ ] Keep sidebar structure shallow enough to browse easily
+- [ ] Avoid giant monolithic pages where possible
+- [ ] Ensure users can quickly find:
+  - [ ] architecture docs
+  - [ ] auth docs
+  - [ ] guides
+  - [ ] reference material
+
+### 4.3 Readability
+- [ ] Keep pages scannable
+- [ ] Use headings consistently
+- [ ] Use callouts for warnings and notes
+- [ ] Use tables only where they improve clarity
+- [ ] Prefer smaller focused pages over one giant page
+
+### 4.4 Search
+- [ ] Enable site search
+- [ ] Ensure page titles and headings are search-friendly
+- [ ] Use consistent terminology across pages
+
+---
+
+## 5. Authentication Documentation Migration
+
+### 5.1 Migration strategy
+- [ ] Use the existing public-safe auth HTML docs as source material
+- [ ] Do not keep the auth docs as one giant page long-term
+- [ ] Split the content into smaller markdown pages
+- [ ] Preserve useful client-facing detail
+- [ ] Remove or avoid internal implementation leakage
+
+### 5.2 Archive source material
+- [ ] Keep the original migrated auth HTML in `archive/`
+- [ ] Treat it as source material, not the final published format
+
+### 5.3 Authentication section structure
+Create the Authentication docs under something like:
+
+- [ ] `docs/services/authentication/index.md`
+- [ ] `docs/services/authentication/overview.md`
+- [ ] `docs/services/authentication/authentication-flows.md`
+- [ ] `docs/services/authentication/token-lifecycle.md`
+- [ ] `docs/services/authentication/api-reference.md`
+- [ ] `docs/services/authentication/user-endpoints.md`
+- [ ] `docs/services/authentication/session-endpoints.md`
+- [ ] `docs/services/authentication/account-deletion.md`
+- [ ] `docs/services/authentication/error-reference.md`
+- [ ] `docs/services/authentication/integration-guide.md`
+
+### 5.4 Authentication landing page
+- [ ] Add a service summary
+- [ ] Explain what the Authentication service is responsible for
+- [ ] Link to all auth subpages
+- [ ] Include quick links for common tasks
+
+### 5.5 Authentication overview page
+- [ ] Explain the purpose of the service
+- [ ] Explain supported auth model at a high level
+- [ ] Explain verification-code-based flows
+- [ ] Explain token categories at a public-safe level
+- [ ] Explain where auth fits into the wider system
+
+### 5.6 Authentication flows page
+Document these flows clearly:
+- [ ] new user registration
+- [ ] returning user login
+- [ ] token refresh
+- [ ] phone number change
+- [ ] account deletion
+
+For each flow:
+- [ ] add step-by-step explanation
+- [ ] add request sequence
+- [ ] add expected responses
+- [ ] add frontend handling guidance
+- [ ] add diagrams where useful
+
+### 5.7 Token lifecycle page
+- [ ] Document access token purpose
+- [ ] Document refresh token purpose
+- [ ] Document setup token purpose
+- [ ] Document token TTLs
+- [ ] Document where tokens are used
+- [ ] Document refresh behavior
+- [ ] Document when clients should re-authenticate
+- [ ] Document how clients should store/replace tokens at a high level
+
+### 5.8 API reference page
+- [ ] Add grouped endpoint reference for auth endpoints
+- [ ] Keep request/response examples
+- [ ] Keep auth requirements
+- [ ] Keep status codes
+- [ ] Keep client-relevant timing details
+- [ ] Remove internal implementation details
+
+### 5.9 User endpoints page
+Document:
+- [ ] `GET /user`
+- [ ] `PATCH /user/rename`
+- [ ] `POST /user/change-phone`
+- [ ] `PATCH /user/confirm-change-phone`
+- [ ] `DELETE /user`
+- [ ] `PATCH /user/confirm-delete`
+
+### 5.10 Session endpoints page
+Document:
+- [ ] `GET /sessions`
+- [ ] `DELETE /sessions/{id}`
+
+### 5.11 Account deletion page
+- [ ] Explain the two-step deletion flow
+- [ ] Explain that deletion is confirmed by OTP
+- [ ] Explain what the client should do after success
+- [ ] Explain that local credentials should be cleared
+- [ ] Explain retry behavior at a client level
+
+### 5.12 Error reference page
+- [ ] Create a dedicated auth error reference
+- [ ] Keep public-facing error messages
+- [ ] Explain what each error means to the client
+- [ ] Explain what the client should do next
+- [ ] Avoid internal enum/framework/storage details unless intentionally public
+
+### 5.13 Integration guide page
+- [ ] Add frontend integration guidance
+- [ ] Explain login flow handling
+- [ ] Explain token refresh handling
+- [ ] Explain logout/session revocation handling
+- [ ] Explain phone change flow handling
+- [ ] Explain account deletion flow handling
+- [ ] Explain common client-side pitfalls
+
+---
+
+## 6. Authentication Content Quality Checklist
+
+### 6.1 Keep these details
+- [ ] token types
+- [ ] token TTLs
+- [ ] verification code TTL
+- [ ] resend cooldown windows
+- [ ] auth requirements per endpoint
+- [ ] request/response shapes
+- [ ] client handling guidance
+- [ ] status codes
+- [ ] public error messages
+
+### 6.2 Avoid these details
+- [ ] database/storage technology names
+- [ ] framework/runtime names
+- [ ] internal serializer annotations
+- [ ] internal enum names unless intentionally public
+- [ ] internal token format details unless intentionally public
+- [ ] internal operation ordering unless it affects client behavior
+- [ ] internal cleanup mechanisms unless client-visible
+- [ ] implementation-specific failure causes that do not help integrators
+
+### 6.3 Consistency checks
+- [ ] use consistent token naming
+- [ ] use consistent auth badge wording
+- [ ] use consistent error wording
+- [ ] use consistent placeholder values
+- [ ] use consistent endpoint formatting
+- [ ] use consistent terminology for identifiers and timestamps
+
+---
+
+## 7. Architecture and Diagram Work
+
+### 7.1 Diagram workflow
+- [ ] Keep editable `.drawio` files in `source/drawio/`
+- [ ] Export `.svg` files for publishing
+- [ ] Store published `.svg` files in the docs tree
+- [ ] Reference diagrams from markdown pages
+- [ ] Add explanatory text under each diagram
+
+### 7.2 Initial architecture diagrams to create
+- [ ] system context diagram
+- [ ] service interaction diagram
+- [ ] authentication flow diagram
+- [ ] token lifecycle diagram
+- [ ] account deletion flow diagram
+- [ ] future device/MQTT flow diagram
+
+### 7.3 Architecture page content
+For each architecture page:
+- [ ] explain purpose of the diagram
+- [ ] explain actors/components
+- [ ] explain key flows
+- [ ] explain assumptions
+- [ ] explain boundaries and responsibilities
+
+---
+
+## 8. Future MQTT / AWS IoT Documentation Preparation
+
+### 8.1 Create room in the structure now
+- [ ] Reserve a future `docs/services/iot/` or similar section
+- [ ] Reserve a future `docs/reference/mqtt-topic-conventions.md`
+- [ ] Reserve a future `docs/guides/connect-device.md`
+
+### 8.2 Future IoT docs should likely include
+- [ ] service overview
+- [ ] device onboarding
+- [ ] MQTT topic reference
+- [ ] payload schemas
+- [ ] connection/authentication model
+- [ ] QoS and retain behavior
+- [ ] publish/subscribe examples
+- [ ] troubleshooting and reconnect guidance
+
+### 8.3 Shared protocol reference
+- [ ] Decide how protocol docs will be separated from service docs
+- [ ] Decide whether MQTT topics live under service docs or shared reference docs
+- [ ] Decide how payload examples will be formatted consistently
+
+---
+
+## 9. Shared Reference Content
+
+Create shared reference pages for cross-cutting conventions.
+
+### Suggested pages
+- [ ] `docs/reference/glossary.md`
+- [ ] `docs/reference/error-handling.md`
+- [ ] `docs/reference/status-codes.md`
+- [ ] `docs/reference/timestamps-and-timezones.md`
+- [ ] `docs/reference/naming-conventions.md`
+- [ ] `docs/reference/auth-conventions.md`
+- [ ] `docs/reference/mqtt-topic-conventions.md` (future)
+
+### Reference content should include
+- [ ] common terminology
+- [ ] shared status code meanings
+- [ ] timestamp format conventions
+- [ ] identifier conventions
+- [ ] auth header conventions
+- [ ] retry guidance where shared across services
+
+---
+
+## 10. Guides to Add Early
+
+### Authentication-related guides
+- [ ] Sign in an existing user
+- [ ] Register a new user
+- [ ] Handle token refresh in a frontend app
+- [ ] Change a phone number
+- [ ] Delete an account safely
+- [ ] Handle auth errors in the client
+
+### Architecture-related guides
+- [ ] How to read the system architecture docs
+- [ ] How services interact at a high level
+
+### Future IoT-related guides
+- [ ] Connect a device
+- [ ] Subscribe to telemetry
+- [ ] Publish commands
+- [ ] Handle reconnects and session recovery
+
+---
+
+## 11. Content Migration Execution Plan
+
+### Phase 1: Foundation
+- [ ] finalize repo structure
+- [ ] initialize docs framework
+- [ ] configure navigation
+- [ ] configure branding
+- [ ] configure deployment
+
+### Phase 2: Authentication migration
+- [ ] migrate auth overview
+- [ ] migrate auth flows
+- [ ] migrate token docs
+- [ ] migrate API reference
+- [ ] migrate user endpoints
+- [ ] migrate session endpoints
+- [ ] migrate account deletion docs
+- [ ] migrate error reference
+- [ ] add integration guide
+
+### Phase 3: Architecture docs
+- [ ] create architecture landing page
+- [ ] add system overview page
+- [ ] add auth architecture page
+- [ ] add first diagrams
+- [ ] add explanatory markdown around diagrams
+
+### Phase 4: Polish
+- [ ] improve page titles
+- [ ] improve cross-linking
+- [ ] improve callouts and examples
+- [ ] improve consistency
+- [ ] improve searchability
+- [ ] improve visual polish
+
+### Phase 5: Future expansion
+- [ ] add IoT docs
+- [ ] add more services
+- [ ] add shared guides
+- [ ] add richer examples
+- [ ] add changelog/versioning strategy if needed
+
+---
+
+## 12. Deployment Tasks
+
+### Cloudflare Pages
+- [ ] connect the `documentation` repo to Cloudflare Pages
+- [ ] configure build command
+- [ ] configure output directory
+- [ ] verify preview deployments
+- [ ] verify production deployment
+
+### Custom domain
+- [ ] connect `docs.eduxal.com`
+- [ ] configure DNS
+- [ ] verify HTTPS
+- [ ] verify redirects if needed
+
+### Production checks
+- [ ] verify home page loads correctly
+- [ ] verify navigation works
+- [ ] verify internal links work
+- [ ] verify images/diagrams load
+- [ ] verify mobile responsiveness
+- [ ] verify search works
+- [ ] verify dark mode if enabled
+
+---
+
+## 13. Documentation Quality Review Checklist
+
+Before considering the Authentication docs “ready”:
+
+### Accuracy
+- [ ] endpoint behavior matches implementation
+- [ ] status codes match implementation
+- [ ] token TTLs match implementation
+- [ ] verification code TTLs match implementation
+- [ ] resend cooldowns match implementation
+- [ ] account deletion flow matches implementation
+
+### Public safety
+- [ ] no database/storage leakage
+- [ ] no framework/runtime leakage
+- [ ] no internal-only implementation details
+- [ ] no accidental secrets or internal URLs
+- [ ] no internal enum names unless intentionally public
+
+### Developer usefulness
+- [ ] examples are copyable
+- [ ] flows are understandable
+- [ ] errors are actionable
+- [ ] frontend guidance is practical
+- [ ] navigation is intuitive
+
+### Consistency
+- [ ] headings are consistent
+- [ ] endpoint formatting is consistent
+- [ ] placeholders are consistent
+- [ ] terminology is consistent
+- [ ] notes/callouts are consistent
+
+---
+
+## 14. Nice-to-Have Enhancements
+
+### Richer docs features
+- [ ] Mermaid diagrams
+- [ ] tabs for multiple example formats
+- [ ] reusable custom components
+- [ ] endpoint cards
+- [ ] protocol badges
+- [ ] architecture callouts
+- [ ] changelog page
+- [ ] release notes page
+
+### Example formats to support later
+- [ ] curl
+- [ ] JavaScript / TypeScript
+- [ ] frontend fetch examples
+- [ ] MQTT publish/subscribe examples
+- [ ] device-side examples where relevant
+
+---
+
+## 15. Immediate Next Tasks
+
+These are the best next actions to execute first in the `documentation` repo:
+
+- [ ] initialize Astro + Starlight
+- [ ] wire the current markdown structure into the docs navigation
+- [ ] create the home page as the default route
+- [ ] create the architecture landing page
+- [ ] create the Authentication service landing page
+- [ ] migrate the current auth docs into markdown pages
+- [ ] split Authentication docs into smaller focused pages
+- [ ] add the account deletion flow docs
+- [ ] add the first architecture diagram exports
+- [ ] connect the repo to Cloudflare Pages
+- [ ] configure `docs.eduxal.com`
+
+---
+
+## 16. Suggested Navigation Model
+
+This is the recommended initial navigation model:
+
+- [ ] Home
+- [ ] Architecture
+  - [ ] Overview
+  - [ ] System Overview
+  - [ ] Authentication Architecture
+- [ ] Services
+  - [ ] Authentication
+    - [ ] Overview
+    - [ ] Authentication Flows
+    - [ ] Token Lifecycle
+    - [ ] API Reference
+    - [ ] User Endpoints
+    - [ ] Session Endpoints
+    - [ ] Account Deletion
+    - [ ] Error Reference
+    - [ ] Integration Guide
+- [ ] Reference
+  - [ ] Glossary
+  - [ ] Status Codes
+  - [ ] Auth Conventions
+- [ ] Guides
+
+---
+
+## 17. Final Principle
+
+The documentation site should be treated as a real product.
+
+That means:
+- [ ] clear structure
+- [ ] good UX
+- [ ] accurate content
+- [ ] public-safe wording
+- [ ] maintainable source files
+- [ ] room to grow across services and protocols
+
+The Authentication docs are the first milestone, not the final shape of the site.
