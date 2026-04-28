@@ -8,11 +8,11 @@ Guides walk through common integration tasks step by step. Each guide is self-co
 ## Authentication guides
 
 - [Sign in an existing user](./sign-in.md)
+- [Register a new user](./register-new-user.md)
 - [Handle token refresh in a frontend app](./handle-token-refresh.md)
-- Register a new user *(coming soon)*
-- Change a phone number *(coming soon)*
-- Delete an account safely *(coming soon)*
-- Handle auth errors in the client *(coming soon)*
+- [Change a phone number](./change-phone-number.md)
+- [Delete an account safely](./delete-account.md)
+- [Handle auth errors in the client](./handle-auth-errors.md)
 
 ## Architecture guides
 
